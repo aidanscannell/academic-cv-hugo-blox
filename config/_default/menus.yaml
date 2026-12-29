@@ -12,19 +12,16 @@ main:
     weight: 11
   - name: Talks
     url: /talks
-    weight: 12
-  - name: Posts
-    url: post/
-    weight: 20
+    weight: 13
   - name: Projects
     url: projects/
-    weight: 30
+    weight: 12
   - name: CV
     url: uploads/curriculum-vitae.pdf
     weight: 60
   - name: Notes
     url: notes/
-    weight: 70
+    weight: 40
   - name: Experience
     url: experience/
     weight: 50

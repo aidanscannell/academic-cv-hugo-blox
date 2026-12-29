@@ -42,7 +42,7 @@ links:
   #- type: dataset
   #  url: 
   - type: slides
-    url: events/phd-talk-at-aalto/slides.pdf
+    url: /talks/phd-talk-at-aalto/slides.pdf
   - type: source
     url: https://github.com/aidanscannell/phd-thesis
   #- type: video

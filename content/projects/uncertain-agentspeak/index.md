@@ -22,7 +22,7 @@ image:
 # Custom links (optional).
 links:
   - type: code
-    url: hhttps://github.com/aidanscannell/uncertain-agentspeak
+    url: https://github.com/aidanscannell/uncertain-agentspeak
   - type: pdf
     url: masters_dissertation_BDI-updated.pdf
 

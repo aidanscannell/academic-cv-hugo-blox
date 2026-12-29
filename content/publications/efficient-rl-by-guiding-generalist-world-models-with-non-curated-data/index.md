@@ -8,9 +8,10 @@ authors:
   - Yi Zhao
   - admin
   - Wenshuai Zhao
-  - Cui Yuxin
+  - Yuxin Hou
   - Tianyu Cui
   - Le Chen
+  - Dieter Büchler
   - Arno Solin
   - Juho Kannala
   - Joni Pajarinen
@@ -26,7 +27,7 @@ publishDate: 2025-05-18T16:01:09+03:00
 # Legend: 0 = Uncategorized; 1 = Conference paper; 2 = Journal article;
 # 3 = Preprint / Working Paper; 4 = Report; 5 = Book; 6 = Book section;
 # 7 = Thesis; 8 = Patent
-publication_types: ["2"]
+publication_types: ["1"]
 
 # Publication name and optional abbreviated publication name.
 #publication: "arXiv preprint arXiv:2502.19544v2"
@@ -34,10 +35,10 @@ publication: "In The Fourteenth International Conference on Learning Representat
 #publication_short: ""
 
 
-abstract: "Leveraging offline data is a promising way to improve the sample efficiency of online reinforcement learning (RL). This paper expands the pool of usable data for offline-to-online RL by leveraging abundant non-curated data that is reward free, of mixed quality, and collected across multiple embodiments. Although learning a world model appears promising for utilizing such data, we find that naive fine-tuning fails to accelerate RL training on many tasks. Through careful investigation, we attribute this failure to the distributional shift between offline and online data during fine-tuning. To address this issue and effectively use the offline data, we propose two essential techniques: i) experience rehearsal and ii) execution guidance. With these modifications, the non-curated offline data substantially improves RL’s sample efficiency. Under limited sample budgets, our method achieves a 102.8% relative improvement in aggregate score over learning from-scratch baselines across 72 visuomotor tasks spanning 6 embodiments. On challenging tasks such as locomotion and robotic manipulation, it outperforms prior methods that utilize offline data by a decent margin."
+abstract: "Leveraging offline data is a promising way to improve the sample efficiency of online reinforcement learning (RL). This paper expands the pool of usable data for offline-to-online RL by leveraging abundant non-curated data that is reward-free, of mixed quality, and collected across multiple embodiments. Although learning a world model appears promising for utilizing such data, we find that naive fine-tuning fails to accelerate RL training on many tasks. Through careful investigation, we attribute this failure to the distributional shift between offline and online data during fine-tuning. To address this issue and effectively use the offline data, we propose two techniques: i) experience rehearsal and ii) execution guidance. With these modifications, the non-curated offline data substantially improves RL's sample efficiency. Under limited sample budgets, our method achieves nearly twice the aggregate score of learning-from-scratch baselines across 72 visuomotor tasks spanning 6 embodiments. On challenging tasks such as locomotion and robotic manipulation, it outperforms prior methods that utilize offline data by a decent margin."
 
 # Summary. An optional shortened abstract.
-summary: ""
+summary: "Pre-training a world model on messy, reward-free data nearly doubles the score of learning from scratch when samples are limited."
 
 tags: ["world-models", "reinforcement-learning"]
 categories: []
@@ -51,8 +52,8 @@ hugoblox:
 links:
   - type: pdf
     url: https://arxiv.org/abs/2502.19544
-  #- type: code
-  #  url: 
+  - type: code
+    url: https://github.com/zhaoyi11/ncrl
   #- type: dataset
   #  url: 
   #- type: slides

@@ -16,4 +16,4 @@ Now we can set up local SSH port forwarding to connect to the cluster
 ```sh
 ssh -N -L localhost:8887:localhost:8886 USERNAME@HOSTNAME.NODE_ID
 ```
-Now we can access the notebook at [localhost:8887](localhost:8887).
+Now we can access the notebook at [localhost:8887](http://localhost:8887).

@@ -1,0 +1,16 @@
+{{- /* The theme's citation view with the page's featured video or image on the left.
+       The title already links to the page, so the media link is hidden from keyboards and screen readers. */ -}}
+{{- $item := .item -}}
+{{- $image := ($item.Resources.ByType "image").GetMatch "*featured*" -}}
+{{- $video := partial "functions/get_featured_video.html" $item -}}
+<div class="pub-media-item">
+  <div class="pub-media">
+    {{- if or $image $video }}
+    <a href="{{ $item.RelPermalink }}" tabindex="-1" aria-hidden="true">
+      {{- with $image }}{{ with .Fit "480x480 webp" }}<img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="" loading="lazy">{{ end }}{{ end -}}
+      {{- with $video }}{{ partial "functions/featured_video_tag.html" (dict "video" . "class" "object-contain") }}{{ end -}}
+    </a>
+    {{- end }}
+  </div>
+  {{ partial "views/citation.html" . }}
+</div>

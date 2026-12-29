@@ -1,0 +1,4 @@
+{{- /* Muted looping video laid over the featured image, which stays as poster and fallback.
+       Playback is handled by assets/js/featured-video.js. Input: dict "video" resource, "class" str */ -}}
+<video class="featured-video {{ .class }}" src="{{ .video.RelPermalink }}" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+{{- /**/ -}}

@@ -1,0 +1,9 @@
+{{- /* Page header: hand the bundle's featured.mp4 to the script, which lays it over the header image. */ -}}
+{{- if and .IsPage (not .Params.image.preview_only) -}}
+  {{- with partial "functions/get_featured_video.html" . -}}
+    <template id="featured-video-header">{{ partial "functions/featured_video_tag.html" (dict "video" . "class" "object-contain") }}</template>
+  {{- end -}}
+{{- end -}}
+{{- with resources.Get "js/featured-video.js" | minify | fingerprint "sha256" -}}
+  <script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" defer></script>
+{{- end -}}

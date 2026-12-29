@@ -112,19 +112,15 @@ skills:
     items:
       - name: HPC Clusters & Multi-GPU
         description: ''
-        percent: 90
         icon: cpu-chip
       - name: Machine Learning
         description: ''
-        percent: 100
         icon: chart-bar
       - name: Reinforcement Learning
         description: ''
-        percent: 100
         icon: chart-bar
       - name: Generative Models
         description: ''
-        percent: 100
         icon: chart-bar
   - name: Coding
     color: '#eeac02'
@@ -132,31 +128,24 @@ skills:
     items:
       - name: Python
         description: ''
-        percent: 95
         icon: python
       - name: PyTorch
         description: ''
-        percent: 95
         icon: code-bracket
       - name: JAX
         description: ''
-        percent: 95
         icon: code-bracket
       - name: Docker
         description: ''
-        percent: 90
         icon: code-bracket
       - name: Kubernetes
         description: ''
-        percent: 90
         icon: code-bracket
       - name: Weights & Biases
         description: ''
-        percent: 90
         icon: document-arrow-up
       - name: Hydra
         description: ''
-        percent: 95
         icon: code-bracket
   - name: Hobbies
     color: '#eeac02'
@@ -164,19 +153,15 @@ skills:
     items:
       - name: Hiking
         description: ''
-        percent: 80
         icon: person-simple-walk
       - name: Building Keyboards
         description: ''
-        percent: 90
         icon: hammer
       - name: Snowboarding
         description: ''
-        percent: 70
         icon: book-open
       - name: Cycling
         description: ''
-        percent: 70
         icon: person-cycling
 
 #languages:
@@ -203,7 +188,7 @@ awards:
     summary: |
       Awarded 300k GPU hours by LUMI Supercomputer for "Sample-efficient Large-scale Reinforcement Learning"
   - title: Funding from Finnish Center of Artificial Intelligence
-    url: https://www.nsf.gov/
+    url: https://fcai.fi/
     date: '2022-06-15'
     awarder: Finnish Center of Artificial Intelligence
     icon: hero/currency-dollar
@@ -217,22 +202,6 @@ awards:
     summary: |
       Awarded a four-year PhD scholarship at University of Bristol with the FARSCOPE Center for Doctoral Training.
 ---
-Hello, I’m Aidan Scannell, a research associate working at the intersection of machine learning, sequential decision-making, and embodied AI.
-My research is driven by the goal of building autonomous agents that can learn and generalize behaviours across a wide range of tasks.
-I’m particularly interested in methods and architectures for learning world models, and in understanding how agents can leverage them to solve new tasks efficiently.
-<!-- Recent advances in generative AI have opened up exciting new directions for world modelling and decision-making, and I’m eager to explore how these developments can push the boundaries of what autonomous agents are capable of. -->
-<!-- Hello, my name is Aidan Scannell and I am a postdoctoral researcher with interests at the intersection of machine learning, sequential decision-making, and robotics.  -->
-<!-- My research focuses on developing autonomous agents capable of learning behaviors to solve a wide range of tasks.  -->
-<!-- I am particularly interested methods and architectures for learning world models, and how agents can best leverage them to solve new challenges quickly and effectively. -->
-<!-- I am particularly interested in using natural language instructions to guide these agents and advancing robotics foundation models, especially foundation world models, to enable agents to solve new challenges quickly and effectively. -->
+I’m a Research Scientist at the [Toyota Research Institute](https://www.tri.global/), working on world models and how they can be used for policy learning and evaluation. My goal is to build autonomous agents that learn and generalise behaviours across a wide range of tasks.
 
-
-### Bio:
-I am a Research Associate at the University of Edinburgh in [The Bayesian and Neural Systems Group](https://www.bayeswatch.com/) working with Amos Storkey and Peter Bell.
-Previously I was a [Finnish Center for Artificial Intelligence](https://fcai.fi/) postdoctoral researcher 
-at [Aalto University](https://www.aalto.fi/en) 
-in Joni Pajarinen's [Robot Learning Lab](https://rl.aalto.fi/)
-and Arno Solin's [Machine Learning Research Group](https://users.aalto.fi/~asolin/group/).
-I obtained my PhD from the [University of Bristol](https://www.bristol.ac.uk/) under the supervision of Arthur Richards and Carl Henrik Ek.
-During my PhD I developed methods for controlling quadcopters in uncertain environments by synergising methods from 
-probabilistic machine learning, stochastic differential geometry and reinforcement learning.
+Previously, I was a Research Associate at the University of Edinburgh with Amos Storkey and Peter Bell, where I co-led the team that won both tracks of the [1X World Model Challenge](/projects/1x-world-model-challenge/). Before that, I was a postdoc at Aalto University with Joni Pajarinen and Arno Solin, where I led the Finnish Center for Artificial Intelligence’s Long Term Decision-Making team. I did my PhD at the University of Bristol on learning to control quadcopters in uncertain environments.

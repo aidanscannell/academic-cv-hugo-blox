@@ -37,7 +37,7 @@ summary: ""
 
 tags: ["reinforcement-learning","offline-rl","offline-to-online-rl"]
 categories: []
-featured: true
+featured: false
 
 
 # Standard identifiers for auto-linking

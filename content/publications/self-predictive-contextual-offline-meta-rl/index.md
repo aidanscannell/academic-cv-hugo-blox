@@ -38,7 +38,7 @@ summary: ""
 
 tags: ["world-models","reinforcement-learning","offline-rl","meta-rl","representation-learning"]
 categories: []
-featured: true
+featured: false
 
 
 hugoblox:

@@ -12,7 +12,7 @@ address:
   postcode:
   country: 
 summary:
-abstract: "This talk presented recent work synergising Bayesian inference and probabilistic Riemannian geometries to control multimodal dynamical systems (quadcopters). The work combines theory from probabilistic Riemannian geometry, that addressed issues of calculating lengths on stochastic manifolds, with trajectory optimisation techniques in learned multimodal dynamics models. The resulting trajectory optimisation technique finds trajectories that remain in a desired dynamics mode whilst avoiding regions of the learned dynamics with high epistemic uncertainty (see my recent [ICRA publication](https://www.aidanscannell.com/publication/trajectory-optimisation-in-learned-multimodal-dynamical-systems-via-latent-ode-collocation/paper.pdf))."
+abstract: "This talk presented recent work synergising Bayesian inference and probabilistic Riemannian geometries to control multimodal dynamical systems (quadcopters). The work combines theory from probabilistic Riemannian geometry, that addressed issues of calculating lengths on stochastic manifolds, with trajectory optimisation techniques in learned multimodal dynamics models. The resulting trajectory optimisation technique finds trajectories that remain in a desired dynamics mode whilst avoiding regions of the learned dynamics with high epistemic uncertainty (see my recent [ICRA publication](https://www.aidanscannell.com/publications/trajectory-optimisation-in-learned-multimodal-dynamical-systems-via-latent-ode-collocation/paper.pdf))."
 
 
 # Talk start and end times.

@@ -41,8 +41,6 @@ image:
 links:
   - type: pdf
     url: slides.pdf
-  - type: slides
-    url: slides
 
 # Markdown Slides (optional).
 #   Associate this event with Markdown slides.

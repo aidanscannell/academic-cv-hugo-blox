@@ -40,7 +40,7 @@ summary: ""
 
 tags: ["reinforcement-learning", "representation-learning", "self-supervised-learning", "continuous-control"]
 categories: []
-featured: true
+featured: false
 
 # Standard identifiers for auto-linking
 hugoblox:

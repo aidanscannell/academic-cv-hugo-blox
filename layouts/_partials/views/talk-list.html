@@ -1,0 +1,15 @@
+{{- /* Compact list of talks: date, title, venue, and links. The theme has no list view that shows a talk's venue. */ -}}
+{{ $item := .item }}
+{{ $venue := slice }}
+{{ with $item.Params.event }}{{ $venue = $venue | append . }}{{ end }}
+{{ with $item.Params.location }}{{ $venue = $venue | append . }}{{ end }}
+<li class="talk-list-item">
+  <time class="talk-list-date" datetime="{{ $item.Date.Format "2006-01-02" }}">{{ $item.Date.Format "Jan 2006" }}</time>
+  <div>
+    <a href="{{ $item.RelPermalink }}" class="underline">{{ $item.Title }}</a>
+    {{ with $venue }}<div class="talk-list-venue">{{ delimit . ", " }}</div>{{ end }}
+    {{ if partial "functions/has_attachments" $item }}
+    <div class="flex flex-wrap space-x-3">{{ partial "page_links" (dict "page" $item "is_list" 1) }}</div>
+    {{ end }}
+  </div>
+</li>

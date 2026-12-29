@@ -7,7 +7,7 @@ title: Generalist World Model Pre-Training for Efficient Reinforcement Learning
 authors:
   - Yi Zhao
   - admin
-  - Cui Yuxin
+  - Yuxin Hou
   - Tianyu Cui
   - Le Chen
   - Arno Solin
@@ -39,7 +39,7 @@ summary: ""
 
 tags: []
 categories: []
-featured: true
+featured: false
 
 # Standard identifiers for auto-linking
 #hugoblox:

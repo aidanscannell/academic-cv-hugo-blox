@@ -1,0 +1,10 @@
+{{- /* Overrides the theme's one-line article-grid view to support a `featured.mp4` in the page bundle.
+       The theme's card is rendered unchanged and the video is inserted after its featured image. */ -}}
+{{- $html := partial "views/card.html" . -}}
+{{- with partial "functions/get_featured_video.html" .item -}}
+  {{- /* Never crop the video. Where the image is cropped to fill the card, back the video so the image cannot show around it. */ -}}
+  {{- $fit := cond ($.config.fill_image | default true) "object-contain featured-video-backed" "object-contain" -}}
+  {{- $video := partial "functions/featured_video_tag.html" (dict "video" . "class" (printf "%s transition-transform duration-500 ease-out group-hover:scale-105" $fit)) -}}
+  {{- $html = replaceRE `(<img[^>]*featured image">)` (printf "${1}%s" $video) $html 1 | safeHTML -}}
+{{- end -}}
+{{- $html -}}

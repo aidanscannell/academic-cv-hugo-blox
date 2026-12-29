@@ -40,7 +40,7 @@ summary: ""
 
 tags: ["reinforcement-learning", "representation-learning", "self-supervised-learning", "continuous-control"]
 categories: []
-featured: true
+featured: false
 
 # Custom links (optional).
 #   Uncomment and edit lines below to show custom links.

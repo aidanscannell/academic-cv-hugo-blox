@@ -33,7 +33,7 @@ tags:
 - Generative AI
 - Large Language Models
 
-featured: true
+featured: false
 
 #hugoblox:
 #  ids:

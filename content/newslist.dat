@@ -29,7 +29,7 @@
 **[03.10.23]**  Giving a talk on ["(Function-space) Laplace approximation for Bayesian neural networks"](/talks/safe-rl-talk) to the [NSF](https://www.nsf.gov/pubs/2021/nsf21035/nsf21035.jsp) [safe RL team](https://naira.mechse.illinois.edu/nsf-award-granted-safe-reinforcement-learning-in-non-stationary-environments-with-fast-adaptation-and-disturbance-prediction/).
 **[03.08.23]**  Presenting our work on ["Neural Networks as Sparse Gaussian Processes for Sequential Learning"](/talks/iwials-2023/) at the [International Workshop of Intelligent Autonomous Learning Systems 2023](https://www.ias.informatik.tu-darmstadt.de/Workshop/IWIALS).
 **[22.06.23]**  New paper accepted to the [Duality Principles for Modern Machine Learning ICML 2023 Workshop](https://dp4ml.github.io/) - [Sparse Function-Space Representation of Neural Networks](/publications/sparse-function-space-representation-of-neural-networks).
-**[03.03.23]**  I've made a [template for writing reproducible ML papers](/posts/reproducible-ml-paper-template/).
+**[03.03.23]**  I've made a [template for writing reproducible ML papers](https://github.com/aidanscannell/reproducible-research-project-template).
 **[24.02.23]**  Camera-ready version of our AISTATS 2023 paper is now on my website - [see here](/publications/mode-constrained-mbrl).
 **[20.01.23]**  Visiting University of Cambridge 13th-14th February and [presenting some of my research](/talks/cambridge-mbrl-under-uncertainty-talk) to [ML@CL](https://mlatcl.github.io/).
 **[20.01.23]**  New paper accepted to [AISTATS 2023](https://virtual.aistats.org/Conferences/2023) - ["Mode-Constrained Model-Based Reinforcement Learning via Gaussian Processes"](/publications/mode-constrained-mbrl).

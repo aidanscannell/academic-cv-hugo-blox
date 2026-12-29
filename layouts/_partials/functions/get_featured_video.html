@@ -1,0 +1,2 @@
+{{/* Returns the page bundle's `*featured*` video resource (e.g. featured.mp4), or nil. */}}
+{{ return (.Resources.ByType "video").GetMatch "*featured*" }}

@@ -35,7 +35,7 @@ tags:
 - Reinforcement Learning
 - Generative AI
 
-featured: true
+featured: false
 
 hugoblox:
   ids:

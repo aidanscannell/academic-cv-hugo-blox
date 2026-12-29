@@ -3,7 +3,7 @@
 
 draft: false
 
-title: "Contextual Latent World Models for Offline Meta Reinforcement Learning"
+title: "Temporal Consistency Improves Generalization in Contextual Offline Meta Reinforcement Learning"
 authors:
   - Mohammadreza Nakhaei
   - admin
@@ -24,14 +24,14 @@ publishDate: 2026-03-03T16:01:09+03:00
 # Legend: 0 = Uncategorized; 1 = Conference paper; 2 = Journal article;
 # 3 = Preprint / Working Paper; 4 = Report; 5 = Book; 6 = Book section;
 # 7 = Thesis; 8 = Patent
-publication_types: ["3"]
+publication_types: ["1"]
 
 # Publication name and optional abbreviated publication name.
-publication: "arXiv preprint arXiv:2603.02935"
+publication: "In The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS)"
 publication_short: ""
 
 
-abstract: "Offline meta-reinforcement learning seeks to learn policies that generalize across related tasks from fixed datasets. Context-based methods infer a task representation from transition histories, but learning effective task representations without supervision remains a challenge. In parallel, latent world models have demonstrated strong self-supervised representation learning through temporal consistency. We introduce contextual latent world models, which condition latent world models on inferred task representations and train them jointly with the context encoder. This enforces task-conditioned temporal consistency, yielding task representations that capture task-dependent dynamics rather than merely discriminating between tasks. Our method learns more expressive task representations and significantly improves generalization to unseen tasks across MuJoCo, Contextual-DeepMind Control, and Meta-World benchmarks."
+abstract: "Offline meta-reinforcement learning seeks to learn a policy that generalizes to new related tasks online. Context-based methods infer a task representation from transition histories, yet learning an effective task representation without supervision remains challenging. Existing methods relying on contrastive learning learn discriminative task representations, but fail to identify task-specific dynamics, while relying on reconstruction can be insufficient to model long-horizon dependencies, limiting generalization to new tasks. We investigate the impact of temporal consistency in latent space on task representation learning, showing that enforcing multi-step predictions in latent space encourages task representations that are able to capture task-dependent dynamics while preventing representation collapse. We provide theoretical analysis characterizing sources of error in value estimation and show through extensive experiments on MuJoCo, Contextual DeepMind Control, and MetaWorld benchmarks that temporal consistency significantly improves both zero-shot and few-shot generalization. Code is available at https://github.com/MohammadrezaNakhaei/SPC."
 
 # Summary. An optional shortened abstract.
 summary: ""
@@ -49,8 +49,8 @@ hugoblox:
 links:
   - type: pdf
     url: https://arxiv.org/pdf/2603.02935
-  #- type: code
-  #  url: https://github.com/MohammadrezaNakhaei/ER-TRL
+  - type: code
+    url: https://github.com/MohammadrezaNakhaei/SPC
   #- type: dataset
   #  url: 
   #- type: slides

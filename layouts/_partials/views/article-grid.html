@@ -1,6 +1,14 @@
 {{- /* Overrides the theme's one-line article-grid view to support a `featured.mp4` in the page bundle.
-       The theme's card is rendered unchanged and the video is inserted after its featured image. */ -}}
+       The theme's card is rendered as is, then the video is inserted after its featured image. */ -}}
 {{- $html := partial "views/card.html" . -}}
+{{- /* Papers with `card_venue` show it in place of the card's first tag. Preprints also get their date. */ -}}
+{{- with .item.Params.card_venue -}}
+  {{- $label := . -}}
+  {{- if hasPrefix (lower .) "arxiv" }}{{ $label = printf "%s · %s" . ($.item.Date.Format "Jan 2006") }}{{ end -}}
+  {{- $html = replaceRE `(?s)<div class="flex items-center gap-2">\s*(<a href="[^"]*">\s*<span[^>]*>[^<]*</span>\s*</a>\s*)?</div>\s*(<h3 id="card-title)` "$2" $html 1 -}}
+  {{- $pill := printf `<div><span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-primary-100 text-primary-800 dark:bg-primary-900/40 dark:text-primary-300">%s</span></div>` (htmlEscape $label) -}}
+  {{- $html = replaceRE `(<h3 id="card-title)` (printf "%s$1" $pill) $html 1 | safeHTML -}}
+{{- end -}}
 {{- with partial "functions/get_featured_video.html" .item -}}
   {{- /* Never crop the video. Where the image is cropped to fill the card, back the video so the image cannot show around it. */ -}}
   {{- $fit := cond ($.config.fill_image | default true) "object-contain featured-video-backed" "object-contain" -}}

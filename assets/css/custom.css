@@ -153,3 +153,9 @@ img:has(+ .featured-video.is-ready) { visibility: hidden; } /* no slivers at the
 .home-bio ~ .hbb-section {
   padding-block: 2.5rem;
 }
+
+/* Homepage selected publications: hide the card's bottom row (first author and date).
+   The theme has no option to hide the author, and naming only the first is misleading for papers. */
+#selected-publications [role="article"] .border-t {
+  display: none;
+}

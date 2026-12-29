@@ -34,6 +34,7 @@ publication_types: ["1"]
 # Publication name and optional abbreviated publication name.
 #publication: "Proceedings of the 43rd International Conference on Machine Learning (ICML)"
 publication: "In The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS), Track on Evaluations and Datasets"
+card_venue: "NeurIPS 2026" # label on the homepage card
 #publication_short: "ICML 2026"
 
 

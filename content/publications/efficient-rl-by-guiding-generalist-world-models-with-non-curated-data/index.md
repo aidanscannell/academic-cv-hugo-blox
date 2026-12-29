@@ -32,6 +32,7 @@ publication_types: ["1"]
 # Publication name and optional abbreviated publication name.
 #publication: "arXiv preprint arXiv:2502.19544v2"
 publication: "In The Fourteenth International Conference on Learning Representations (ICLR)"
+card_venue: "ICLR 2026" # label on the homepage card
 #publication_short: ""
 
 

@@ -29,6 +29,7 @@ publication_types: ["1"]
 
 # Publication name and optional abbreviated publication name.
 publication: "Forty-Third International Conference on Machine Learning (ICML)"
+card_venue: "ICML 2026" # label on the homepage card
 #publication: arXiv preprint arXiv:2602.10743
 #publication_short: "ICML 2026"
 

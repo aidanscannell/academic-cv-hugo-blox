@@ -29,6 +29,7 @@ publication_types: ["1"]
 
 # Publication name and optional abbreviated publication name.
 publication: In The Twelfth International Conference on Learning Representations (ICLR)
+card_venue: "ICLR 2024" # label on the homepage card
 #publication_short: In ICLR 2024
 
 

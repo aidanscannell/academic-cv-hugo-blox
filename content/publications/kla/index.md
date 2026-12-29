@@ -28,7 +28,7 @@ publishDate: 2023-10-19T16:01:09+03:00
 publication_types: ["1"]
 
 # Publication name and optional abbreviated publication name.
-publication: "Fourth-Third International Conference on Machine Learning (ICML)"
+publication: "Forty-Third International Conference on Machine Learning (ICML)"
 #publication: arXiv preprint arXiv:2602.10743
 #publication_short: "ICML 2026"
 

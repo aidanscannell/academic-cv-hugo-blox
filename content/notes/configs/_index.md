@@ -1,12 +1,12 @@
 ---
-title: .Dotfiles
-linktitle: .Dotfiles
-
+title: Dotfiles
+linktitle: Dotfiles
 date: 2018-09-09
 type: docs
-weight: 15
+weight: 50
+aliases:
+  - /notes/configs/doom-emacs-config/
+  - /notes/configs/osx-dotfiles/
 ---
 
-My .dotfiles for OSX, Emacs, etc...
-
-{{< list-pages >}}
+My macOS and Emacs configuration is on GitHub: [literate-dotfiles](https://github.com/aidanscannell/literate-dotfiles).

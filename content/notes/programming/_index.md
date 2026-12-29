@@ -1,12 +1,12 @@
 ---
 title: Programming
 linktitle: Programming
-summary: 
+summary: How I set up ML projects and run experiments.
 date: 2018-09-09
 type: docs
-weight: 20
+weight: 10
 ---
 
-Some notes on my programming. Mainly just ML stuff.
+How I set up ML projects and run experiments.
 
 {{< list-pages >}}

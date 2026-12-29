@@ -2,9 +2,9 @@
 title: HPC Cluster
 date: 2018-09-09
 type: docs
-weight: 10
+weight: 20
 ---
 
-Some notes on HPC clusters for ML experiments.
+Running ML experiments on SLURM clusters.
 
 {{< list-pages >}}

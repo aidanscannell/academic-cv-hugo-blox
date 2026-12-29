@@ -2,6 +2,10 @@
 title: "Gaussian Process Regression"
 summary: "This post introduces the theory underpinning Gaussian process regression and provides a basic walk-through in python. "
 date: 2019-10-01
+type: docs
+# Moved from Posts; keeps the old URL working.
+aliases:
+  - /post/gaussian-process-regression/
 draft: false
 math: true
 authors: 
